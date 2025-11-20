@@ -1,0 +1,4 @@
+data/
+bin/
+.vscode/
+*.DS_Store
