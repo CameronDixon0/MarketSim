@@ -2,3 +2,7 @@ data/
 bin/
 .vscode/
 *.DS_Store
+uv.lock
+timp.bin
+:w
+backups/
